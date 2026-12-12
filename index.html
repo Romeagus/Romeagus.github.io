@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Romeagus — AI Agents, MCP Servers & Fintech Systems</title>
+    <meta
+      name="description"
+      content="Builder from Argentina shipping production Model Context Protocol (MCP) servers, x402 agentic payment APIs, Apify Actors, and real-time fintech/retail edge applications on Cloudflare Workers."
+    />
+    <meta property="og:title" content="Romeagus — AI Agents, MCP Servers & Fintech Systems" />
+    <meta
+      property="og:description"
+      content="Production MCP servers, x402 USDC micropayments on Base, Apify Actors, and ConQuéPago (live Argentine supermarket & banking optimizer)."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://romeagus.github.io/" />
+    <link rel="canonical" href="https://romeagus.github.io/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-glow" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand" aria-label="Romeagus Home">
+          <span class="brand-mark">R/</span>
+          <span class="brand-name">Romeagus</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#projects" data-i18n="navProjects">Projects</a>
+          <a href="#stack" data-i18n="navStack">Architecture</a>
+          <a href="#contact" data-i18n="navContact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="lang-toggle" role="group" aria-label="Language switcher">
+            <button type="button" class="lang-btn is-active" data-lang="en">EN</button>
+            <button type="button" class="lang-btn" data-lang="es">ES</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- HERO -->
+      <section class="hero container">
+        <div class="hero-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span data-i18n="heroBadge">Buenos Aires, Argentina · Shipping AI Agents & Fintech Edge Systems</span>
+        </div>
+
+        <h1 class="hero-title" data-i18n="heroTitle">
+          Building production MCP servers, agentic payment APIs &amp; fintech tools.
+        </h1>
+
+        <p class="hero-subtitle" data-i18n="heroSubtitle">
+          I build and operate real-world edge software on Cloudflare Workers: Streamable HTTP Model Context Protocol (MCP)
+          servers, <code>x402</code> USDC micropayment paywalls on Base, Apify Actors, and live retail/banking optimizers.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary" data-i18n="ctaProjects">Inspect live systems ↓</a>
+          <a
+            href="https://github.com/Romeagus"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-secondary"
+          >
+            GitHub (@Romeagus) ↗
+          </a>
+          <a
+            href="https://apify.com/calming_suede"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-ghost"
+          >
+            Apify Store ↗
+          </a>
+        </div>
+
+        <div class="metrics-strip">
+          <div class="metric-box">
+            <div class="metric-value">3</div>
+            <div class="metric-label" data-i18n="metricWorkers">Live Cloudflare Edge Workers</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-value">9</div>
+            <div class="metric-label" data-i18n="metricTools">Streamable HTTP MCP Tools</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-value">2</div>
+            <div class="metric-label" data-i18n="metricActors">Published Pay-Per-Event Actors</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRODUCTION PROJECTS -->
+      <section id="projects" class="section container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="projectsEyebrow">IN PRODUCTION</span>
+          <h2 class="section-title" data-i18n="projectsTitle">Live systems you can test right now</h2>
+          <p class="section-desc" data-i18n="projectsDesc">
+            Click <strong>Ping /mcp</strong> on any system to query the live production Cloudflare Worker directly from
+            your browser and inspect its real JSON-RPC discovery payload.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- PROJECT 1: ConQuéPago -->
+          <article class="project-card" data-project="conquepago">
+            <div class="card-top">
+              <span class="tag-domain" data-i18n="p1Domain">Fintech · Retail PWA + Public MCP</span>
+              <span class="status-pill">
+                <span class="status-dot"></span>
+                conquepago.app
+              </span>
+            </div>
+
+            <h3 class="card-title">ConQuéPago</h3>
+            <p class="card-summary" data-i18n="p1Summary">
+              Smart Argentine payment optimizer and live supermarket barcode scanner that computes true checkout cost by
+              combining real-time shelf promos, bank/wallet reintegros, weekly/monthly cap tracking, and per-bank legal
+              product exclusions.
+            </p>
+
+            <ul class="card-highlights">
+              <li data-i18n="p1Bullet1">
+                <strong>Live 7-chain retail lookup:</strong> queries VTEX (Carrefour, Día, Jumbo, Disco, Vea, ChangoMÁS)
+                &amp; Coto Endeca APIs with 4-hour Cloudflare Edge caching and IP rate limiting.
+              </li>
+              <li data-i18n="p1Bullet2">
+                <strong>Legal exclusion engine:</strong> auto-classifies scanned items (meat, oils, electro, alcohol,
+                non-stackable shelf deals) from supermarket category trees and dynamically re-ranks the winning card.
+              </li>
+              <li data-i18n="p1Bullet3">
+                <strong>Multi-channel architecture:</strong> single data engine powering React PWA, 27 Edge SSR GEO/SEO
+                pages (<code>/descuentos/*</code>), and a public Streamable HTTP MCP server (4 tools at <code>/mcp</code>).
+              </li>
+            </ul>
+
+            <div class="tech-row">
+              <span>Cloudflare Workers</span>
+              <span>React + Vite PWA</span>
+              <span>MCP (4 tools)</span>
+              <span>VTEX / Endeca API</span>
+              <span>Edge SSR + JSON-LD</span>
+            </div>
+
+            <div class="card-actions">
+              <a
+                href="https://conquepago.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-sm btn-primary"
+                data-i18n="btnOpenApp"
+              >
+                Open Web App ↗
+              </a>
+              <a
+                href="https://conquepago.app/descuentos"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-sm btn-secondary"
+              >
+                /descuentos ↗
+              </a>
+              <button
+                type="button"
+                class="btn btn-sm btn-terminal js-ping-mcp"
+                data-endpoint="https://conquepago.app/mcp"
+                data-target="inspector-conquepago"
+              >
+                ⚡ Ping /mcp
+              </button>
+            </div>
+
+            <div id="inspector-conquepago" class="inspector-drawer" hidden></div>
+          </article>
+
+          <!-- PROJECT 2: Argentina BCRA Credit Risk MCP -->
+          <article class="project-card" data-project="bcra">
+            <div class="card-top">
+              <span class="tag-domain" data-i18n="p2Domain">RegTech · x402 Paid MCP + Apify Actor</span>
+              <span class="status-pill">
+                <span class="status-dot"></span>
+                bcra.conquepago.app
+              </span>
+            </div>
+
+            <h3 class="card-title" data-i18n="p2Title">Argentina BCRA Credit Risk &amp; Bounced Checks</h3>
+            <p class="card-summary" data-i18n="p2Summary">
+              Automated KYB/KYC risk screening API and MCP server connected directly to Argentina’s Central Bank (BCRA
+              Central de Deudores v1.0). Validates CUIT/CUIL checksums, inspects 24-month debtor history &amp; bounced
+              checks, and returns a 0–100 credit risk verdict.
+            </p>
+
+            <ul class="card-highlights">
+              <li data-i18n="p2Bullet1">
+                <strong>Agentic HTTP 402 paywall (<code>x402</code>):</strong> settles $0.02 USDC micropayments on Base
+                (<code>eip155:8453</code>) per paid risk report, with OpenAPI 3.1 + Bazaar discovery metadata.
+              </li>
+              <li data-i18n="p2Bullet2">
+                <strong>Zero-key official data + deterministic scoring:</strong> Modulo-11 CUIT validator, BCRA
+                Situación 1–5 analysis, unpaid rejected checks aggregation, and 1-hour Edge caching.
+              </li>
+              <li data-i18n="p2Bullet3">
+                <strong>Multi-rail distribution:</strong> live on Cloudflare Workers (<code>x402scan</code> &amp; Glama),
+                published on Apify Store (Pay-Per-Event), plus a ready-to-import n8n screening workflow.
+              </li>
+            </ul>
+
+            <div class="tech-row">
+              <span>x402 (USDC / Base)</span>
+              <span>MCP (3 tools)</span>
+              <span>OpenAPI 3.1</span>
+              <span>BCRA Official API</span>
+              <span>Apify Actor</span>
+              <span>n8n</span>
+            </div>
+
+            <div class="card-actions">
+              <a
+                href="https://github.com/Romeagus/ar-bcra-risk-mcp"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-sm btn-primary"
+              >
+                GitHub Repo ↗
+              </a>
+              <a
+                href="https://apify.com/calming_suede/ar-bcra-credit-risk"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-sm btn-secondary"
+              >
+                Apify Store ↗
+              </a>
+              <a
+                href="https://bcra.conquepago.app/openapi.json"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-sm btn-ghost"
+              >
+                OpenAPI ↗
+              </a>
+              <button
+                type="button"
+                class="btn btn-sm btn-terminal js-ping-mcp"
+                data-endpoint="https://bcra.conquepago.app/mcp"
+                data-target="inspector-bcra"
+              >
+                ⚡ Ping /mcp
+              </button>
+            </div>
+
+            <div id="inspector-bcra" class="inspector-drawer" hidden></div>
+          </article>
+
+          <!-- PROJECT 3: US Federal EHS Violations & Compliance Leads -->
+          <article class="project-card" data-project="ehs">
+            <div class="card-top">
+              <span class="tag-domain" data-i18n="p3Domain">B2B Compliance · x402 Paid MCP + Apify Actor</span>
+              <span class="status-pill">
+                <span class="status-dot"></span>
+                ehs.conquepago.app
+              </span>
+            </div>
+
+            <h3 class="card-title" data-i18n="p3Title">US Federal EHS Violations &amp; B2B Compliance Leads</h3>
+            <p class="card-summary" data-i18n="p3Summary">
+              Lead-intelligence MCP server and Apify Actor querying official US federal environmental &amp; workplace
+              safety enforcement registries (US EPA ECHO + optional DOL OSHA v4) to rank high-urgency B2B compliance
+              prospects for insurers, consultants, and legal teams.
+            </p>
+
+            <ul class="card-highlights">
+              <li data-i18n="p3Bullet1">
+                <strong>Commercial urgency scoring (0–100):</strong> normalizes multi-agency penalties, serious/high-priority
+                violations, and NAICS industry filters into actionable B2B lead records.
+              </li>
+              <li data-i18n="p3Bullet2">
+                <strong>Dual monetization rails:</strong> HTTP <code>402</code> USDC micropayments on Base ($0.03/query)
+                for autonomous AI agents + Pay-Per-Event billing on Apify Store for scraping/ops teams.
+              </li>
+              <li data-i18n="p3Bullet3">
+                <strong>End-to-end automation:</strong> exposes OpenAPI 3.1, <code>/.well-known/x402</code>, Streamable
+                HTTP MCP (2 tools), and a scheduled n8n hot-leads monitor template.
+              </li>
+            </ul>
+
+            <div class="tech-row">
+              <span>x402 (USDC / Base)</span>
+              <span>MCP (2 tools)</span>
+              <span>US EPA ECHO API</span>
+              <span>Apify Actor</span>
+              <span>Cloudflare Workers</span>
+              <span>n8n</span>
+            </div>
+
+            <div class="card-actions">
+              <a
+                href="https://github.com/Romeagus/us-ehs-compliance-mcp"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-sm btn-primary"
+              >
+                GitHub Repo ↗
+              </a>
+              <a
+                href="https://apify.com/calming_suede/us-osha-safety-leads"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-sm btn-secondary"
+              >
+                Apify Store ↗
+              </a>
+              <a
+                href="https://ehs.conquepago.app/openapi.json"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-sm btn-ghost"
+              >
+                OpenAPI ↗
+              </a>
+              <button
+                type="button"
+                class="btn btn-sm btn-terminal js-ping-mcp"
+                data-endpoint="https://ehs.conquepago.app/mcp"
+                data-target="inspector-ehs"
+              >
+                ⚡ Ping /mcp
+              </button>
+            </div>
+
+            <div id="inspector-ehs" class="inspector-drawer" hidden></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ARCHITECTURE & CAPABILITIES -->
+      <section id="stack" class="section container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="stackEyebrow">ARCHITECTURE &amp; FOCUS</span>
+          <h2 class="section-title" data-i18n="stackTitle">How these systems are built</h2>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <div class="pillar-num">01</div>
+            <h3 data-i18n="pillar1Title">Agentic Protocols &amp; Payments</h3>
+            <p data-i18n="pillar1Body">
+              Streamable HTTP MCP servers (JSON-RPC 2.0) designed for Claude, Cursor, and autonomous agents, paired with
+              <code>x402</code> HTTP 402 paywalls, Bazaar schemas, and OpenAPI 3.1 discovery so machines can discover and
+              pay per call without API keys.
+            </p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-num">02</div>
+            <h3 data-i18n="pillar2Title">Edge-First Infrastructure</h3>
+            <p data-i18n="pillar2Body">
+              Stateless Cloudflare Workers with versioned Edge Cache API keys, per-IP rate limiting, structured JSON
+              observability logs, and server-side rendered SEO/GEO pages serving sub-50ms cached responses globally.
+            </p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-num">03</div>
+            <h3 data-i18n="pillar3Title">Deterministic Domain Engines</h3>
+            <p data-i18n="pillar3Body">
+              Zero LLM guesswork where math and compliance matter: Modulo-11 tax ID verification, real-time supermarket
+              gondola/promo parsers, legal product-exclusion classifiers, and transparent risk scoring.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="section container">
+        <div class="contact-card">
+          <div>
+            <span class="eyebrow" data-i18n="contactEyebrow">GET IN TOUCH</span>
+            <h2 class="contact-title" data-i18n="contactTitle">Let’s build something useful.</h2>
+            <p class="contact-desc" data-i18n="contactDesc">
+              Interested in AI agent infrastructure, MCP integrations, fintech products, or automated B2B data pipelines.
+              Reach out on GitHub or inspect any of the live endpoints above.
+            </p>
+          </div>
+
+          <div class="contact-links">
+            <a
+              href="https://github.com/Romeagus"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              GitHub · @Romeagus ↗
+            </a>
+            <a
+              href="https://apify.com/calming_suede"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              Apify Store · calming_suede ↗
+            </a>
+            <a
+              href="https://conquepago.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-ghost"
+            >
+              conquepago.app ↗
+            </a>
+            <!-- Cuando crees tu cuenta profesional de X o quieras sumar LinkedIn, descomentá y pegá tus URLs:
+            <a href="https://x.com/TU_HANDLE" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">X (Twitter) ↗</a>
+            <a href="https://linkedin.com/in/TU_PERFIL" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn ↗</a>
+            -->
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer container">
+      <span>© 2026 Romeagus · Buenos Aires, AR</span>
+      <span class="footer-mono">Hosted on GitHub Pages · Zero trackers</span>
+    </footer>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
