@@ -1,127 +1,149 @@
 const TRANSLATIONS = {
   en: {
-    navProjects: 'Projects',
-    navStack: 'Architecture',
+    navWork: 'Work',
+    navApproach: 'Approach',
     navContact: 'Contact',
-    heroBadge: 'Buenos Aires, Argentina · Shipping AI Agents & Fintech Edge Systems',
-    heroTitle: 'Building production MCP servers, agentic payment APIs & fintech tools.',
+    heroBadge: 'Buenos Aires, AR · AI Workflows, Fintech & Edge Systems',
+    heroTitle: 'I build production AI workflows, fintech tools & edge APIs.',
     heroSubtitle:
-      'I build and operate real-world edge software on Cloudflare Workers: Streamable HTTP Model Context Protocol (MCP) servers, <code>x402</code> USDC micropayment paywalls on Base, Apify Actors, and live retail/banking optimizers.',
-    ctaProjects: 'Inspect live systems ↓',
-    metricWorkers: 'Live Cloudflare Edge Workers',
-    metricTools: 'Streamable HTTP MCP Tools',
-    metricActors: 'Published Pay-Per-Event Actors',
-    projectsEyebrow: 'IN PRODUCTION',
-    projectsTitle: 'Live systems you can test right now',
-    projectsDesc:
-      'Click <strong>Ping /mcp</strong> on any system to query the live production Cloudflare Worker directly from your browser and inspect its real JSON-RPC discovery payload.',
-    p1Domain: 'Fintech · Retail PWA + Public MCP',
+      'Focused on practical software that ships and runs cleanly in production: Cloudflare Workers, TypeScript + PostgreSQL bots, deterministic financial engines, and Streamable HTTP MCP servers.',
+    ctaWork: 'View projects ↓',
+    statSystems: 'Shipped systems',
+    statChains: 'Live retail APIs',
+    statTools: 'Production MCP tools',
+    statWorkers: 'Edge Workers live',
+    workEyebrow: 'SELECTED WORK',
+    workTitle: 'Shipped systems you can inspect right now',
+    workDesc:
+      'Use <strong>Ping /mcp</strong> on any edge service to query the live Cloudflare Worker directly from your browser.',
+    p1Domain: 'Fintech · Retail PWA + MCP',
     p1Summary:
-      'Smart Argentine payment optimizer and live supermarket barcode scanner that computes true checkout cost by combining real-time shelf promos, bank/wallet reintegros, weekly/monthly cap tracking, and per-bank legal product exclusions.',
+      'Live Argentine supermarket scanner and payment optimizer computing real checkout cost across shelf promos, bank/wallet reintegros, caps, and legal exclusions.',
     p1Bullet1:
-      '<strong>Live 7-chain retail lookup:</strong> queries VTEX (Carrefour, Día, Jumbo, Disco, Vea, ChangoMÁS) &amp; Coto Endeca APIs with 4-hour Cloudflare Edge caching and IP rate limiting.',
+      '<strong>11 live chains:</strong> 7 national + 4 regional VTEX/Endeca APIs with full-cart comparison, top-seller search ranking, and 4h Cloudflare Edge cache.',
     p1Bullet2:
-      '<strong>Legal exclusion engine:</strong> auto-classifies scanned items (meat, oils, electro, alcohol, non-stackable shelf deals) from supermarket category trees and dynamically re-ranks the winning card.',
+      '<strong>Deterministic rules:</strong> auto-classifies legal exclusions (meat, oils, electro, non-stackable deals) plus an offline auto-checking smart shopping list.',
     p1Bullet3:
-      '<strong>Multi-channel architecture:</strong> single data engine powering React PWA, 27 Edge SSR GEO/SEO pages (<code>/descuentos/*</code>), and a public Streamable HTTP MCP server (4 tools at <code>/mcp</code>).',
-    btnOpenApp: 'Open Web App ↗',
-    p2Domain: 'RegTech · x402 Paid MCP + Apify Actor',
-    p2Title: 'Argentina BCRA Credit Risk & Bounced Checks',
+      '<strong>Multi-surface edge:</strong> React PWA, 54 Edge SSR SEO/GEO routes + <code>/llms.txt</code>, and a public Streamable HTTP MCP server (5 tools).',
+    btnOpenApp: 'Open App ↗',
+    p4Domain: 'Conversational Fintech · Telegram Bot',
+    p4Title: 'Bot Gastos — AI Expense Tracker',
+    p4Summary:
+      'Multimodal Telegram assistant for personal finance that logs expenses from text, voice notes, or receipt photos with strict financial guardrails and natural-language queries.',
+    p4Bullet1:
+      '<strong>Multimodal &amp; multi-intent:</strong> transcribes audio (Groq Whisper), parses receipts (Vision), and splits up to 5 instructions per message with Zod validation.',
+    p4Bullet2:
+      '<strong>Safe human-in-the-loop:</strong> low-confidence parses and receipts require inline button confirmation; destructive commands never run blindly from voice.',
+    p4Bullet3:
+      '<strong>Production backend:</strong> strict TypeScript, typed PostgreSQL (<code>pg</code>), idempotent ISO-week cron summaries, es-AR Excel-safe CSV export, and DB-free <code>node:test</code> suite.',
+    btnViewCode: 'GitHub Repo ↗',
+    p2Domain: 'RegTech · x402 Paid MCP + Apify',
+    p2Title: 'BCRA Credit Risk & Bounced Checks',
     p2Summary:
-      'Automated KYB/KYC risk screening API and MCP server connected directly to Argentina’s Central Bank (BCRA Central de Deudores v1.0). Validates CUIT/CUIL checksums, inspects 24-month debtor history &amp; bounced checks, and returns a 0–100 credit risk verdict.',
+      'KYB/KYC credit risk API and MCP server connected directly to Argentina’s Central Bank (BCRA v1.0) with CUIT validation, 24-month debtor history, and a 0–100 risk score.',
     p2Bullet1:
-      '<strong>Agentic HTTP 402 paywall (<code>x402</code>):</strong> settles $0.02 USDC micropayments on Base (<code>eip155:8453</code>) per paid risk report, with OpenAPI 3.1 + Bazaar discovery metadata.',
+      '<strong>HTTP 402 paywall (<code>x402</code>):</strong> settles $0.02 USDC micropayments on Base per report with OpenAPI 3.1 + Bazaar discovery metadata.',
     p2Bullet2:
-      '<strong>Zero-key official data + deterministic scoring:</strong> Modulo-11 CUIT validator, BCRA Situación 1–5 analysis, unpaid rejected checks aggregation, and 1-hour Edge caching.',
+      '<strong>Deterministic scoring:</strong> Modulo-11 CUIT checksums, BCRA Situación 1–5 evaluation, unpaid bounced checks totals, and 1h Edge caching.',
     p2Bullet3:
-      '<strong>Multi-rail distribution:</strong> live on Cloudflare Workers (<code>x402scan</code> &amp; Glama), published on Apify Store (Pay-Per-Event), plus a ready-to-import n8n screening workflow.',
-    p3Domain: 'B2B Compliance · x402 Paid MCP + Apify Actor',
-    p3Title: 'US Federal EHS Violations & B2B Compliance Leads',
+      '<strong>Multi-rail distribution:</strong> live on Cloudflare Workers, Apify Store (Pay-Per-Event), and a ready-to-import n8n screening workflow.',
+    p3Domain: 'B2B Data · x402 Paid MCP + Apify',
+    p3Title: 'US Federal EHS Compliance Leads',
     p3Summary:
-      'Lead-intelligence MCP server and Apify Actor querying official US federal environmental &amp; workplace safety enforcement registries (US EPA ECHO + optional DOL OSHA v4) to rank high-urgency B2B compliance prospects for insurers, consultants, and legal teams.',
+      'Lead-intelligence MCP server and Apify Actor querying US federal environmental &amp; safety enforcement registries (EPA ECHO + OSHA) to score urgent B2B compliance prospects.',
     p3Bullet1:
-      '<strong>Commercial urgency scoring (0–100):</strong> normalizes multi-agency penalties, serious/high-priority violations, and NAICS industry filters into actionable B2B lead records.',
+      '<strong>Urgency scoring (0–100):</strong> normalizes federal penalties, serious violations, and NAICS industry codes into clean CRM-ready B2B records.',
     p3Bullet2:
-      '<strong>Dual monetization rails:</strong> HTTP <code>402</code> USDC micropayments on Base ($0.03/query) for autonomous AI agents + Pay-Per-Event billing on Apify Store for scraping/ops teams.',
+      '<strong>Dual monetization:</strong> HTTP <code>402</code> USDC on Base ($0.03/query) for autonomous agents + Pay-Per-Event billing on Apify Store.',
     p3Bullet3:
-      '<strong>End-to-end automation:</strong> exposes OpenAPI 3.1, <code>/.well-known/x402</code>, Streamable HTTP MCP (2 tools), and a scheduled n8n hot-leads monitor template.',
-    stackEyebrow: 'ARCHITECTURE & FOCUS',
-    stackTitle: 'How these systems are built',
-    pillar1Title: 'Agentic Protocols & Payments',
+      '<strong>Automation-ready:</strong> OpenAPI 3.1, <code>/.well-known/x402</code>, Streamable HTTP MCP (2 tools), and scheduled n8n alert template.',
+    approachEyebrow: 'ENGINEERING APPROACH',
+    approachTitle: 'How I build',
+    pillar1Title: 'Deterministic logic where accuracy matters',
     pillar1Body:
-      'Streamable HTTP MCP servers (JSON-RPC 2.0) designed for Claude, Cursor, and autonomous agents, paired with <code>x402</code> HTTP 402 paywalls, Bazaar schemas, and OpenAPI 3.1 discovery so machines can discover and pay per call without API keys.',
-    pillar2Title: 'Edge-First Infrastructure',
+      'AI handles language, voice, and vision; deterministic code handles money, tax IDs, Zod schemas, exclusion rules, and human-in-the-loop confirmations.',
+    pillar2Title: 'Lean edge & backend reliability',
     pillar2Body:
-      'Stateless Cloudflare Workers with versioned Edge Cache API keys, per-IP rate limiting, structured JSON observability logs, and server-side rendered SEO/GEO pages serving sub-50ms cached responses globally.',
-    pillar3Title: 'Deterministic Domain Engines',
+      'Cloudflare Workers, PostgreSQL, versioned Edge caching, idempotent scheduled jobs, rate limiting, and automated unit tests without heavy bloat.',
+    pillar3Title: 'Shipped end-to-end',
     pillar3Body:
-      'Zero LLM guesswork where math and compliance matter: Modulo-11 tax ID verification, real-time supermarket gondola/promo parsers, legal product-exclusion classifiers, and transparent risk scoring.',
-    contactEyebrow: 'GET IN TOUCH',
-    contactTitle: 'Let’s build something useful.',
+      'From schema and external API integration to clean mobile UX, Edge SSR indexing, Docker deployment, and machine-readable MCP / OpenAPI endpoints.',
+    contactTitle: 'Let’s talk.',
     contactDesc:
-      'Interested in AI agent infrastructure, MCP integrations, fintech products, or automated B2B data pipelines. Reach out on GitHub or inspect any of the live endpoints above.',
+      'Open to AI Operations, automation, fintech product, or backend builder roles — and happy to walk through any system above.',
   },
   es: {
-    navProjects: 'Proyectos',
-    navStack: 'Arquitectura',
+    navWork: 'Proyectos',
+    navApproach: 'Enfoque',
     navContact: 'Contacto',
-    heroBadge: 'Buenos Aires, Argentina · Agentes IA, Servidores MCP y Sistemas Fintech',
-    heroTitle: 'Construyo servidores MCP, APIs de pagos agénticos y herramientas fintech en producción.',
+    heroBadge: 'Buenos Aires, AR · Flujos de IA, Fintech y Sistemas Edge',
+    heroTitle: 'Construyo flujos de IA, herramientas fintech y APIs en producción.',
     heroSubtitle:
-      'Desarrollo y opero software en el borde sobre Cloudflare Workers: servidores Model Context Protocol (MCP) vía Streamable HTTP, paywalls <code>x402</code> en USDC sobre Base, Actors en Apify y optimizadores de pagos/retail en vivo.',
-    ctaProjects: 'Probar sistemas en vivo ↓',
-    metricWorkers: 'Cloudflare Workers en producción',
-    metricTools: 'Tools MCP (Streamable HTTP)',
-    metricActors: 'Actors publicados (Pay-Per-Event)',
-    projectsEyebrow: 'EN PRODUCCIÓN',
-    projectsTitle: 'Sistemas reales que podés probar ahora mismo',
-    projectsDesc:
-      'Hacé clic en <strong>Ping /mcp</strong> en cualquier proyecto para consultar el Cloudflare Worker real desde tu navegador y ver su respuesta JSON-RPC en vivo.',
-    p1Domain: 'Fintech · PWA Retail + MCP Público',
+      'Enfocado en software práctico que corre limpio en producción: Cloudflare Workers, bots en TypeScript + PostgreSQL, motores financieros determinísticos y servidores MCP.',
+    ctaWork: 'Ver proyectos ↓',
+    statSystems: 'Sistemas publicados',
+    statChains: 'Cadenas retail en vivo',
+    statTools: 'Tools MCP activas',
+    statWorkers: 'Edge Workers en vivo',
+    workEyebrow: 'PROYECTOS SELECCIONADOS',
+    workTitle: 'Sistemas reales que podés probar ahora mismo',
+    workDesc:
+      'Tocá <strong>Ping /mcp</strong> en cualquier servicio edge para consultar el Cloudflare Worker real desde tu navegador.',
+    p1Domain: 'Fintech · PWA Retail + MCP',
     p1Summary:
-      'Optimizador de medios de pago en Argentina y escáner de precios de supermercado en vivo que calcula el monto real final cruzando promos de góndola, reintegros bancarios, topes semanales/mensuales y exclusiones legales por cadena.',
+      'Escáner de supermercados en vivo y optimizador de pagos en Argentina que calcula el costo real final cruzando promos de góndola, reintegros bancarios, topes y exclusiones legales.',
     p1Bullet1:
-      '<strong>Consulta en vivo a 7 cadenas:</strong> integra APIs públicas de VTEX (Carrefour, Día, Jumbo, Disco, Vea, ChangoMÁS) y Endeca de Coto con caché en el borde de 4 horas y rate limit por IP.',
+      '<strong>11 cadenas en vivo:</strong> 7 nacionales + 4 regionales (APIs VTEX/Endeca) con comparador de changuito completo, ranking por más vendidos y caché Edge de 4 hs.',
     p1Bullet2:
-      '<strong>Motor de exclusiones legales:</strong> clasifica automáticamente cada producto escaneado (carnes, aceites, electro, alcohol, ofertas no acumulables) desde el árbol de categorías del súper y recalcula la tarjeta ganadora.',
+      '<strong>Reglas determinísticas:</strong> clasifica exclusiones legales (carne, aceite, electro, ofertas no acumulables) y suma lista de compras inteligente que se tacha sola offline.',
     p1Bullet3:
-      '<strong>Arquitectura multicanal:</strong> una sola fuente de verdad que alimenta la PWA en React, 27 páginas SSR de SEO/GEO (<code>/descuentos/*</code>) y un servidor MCP público con 4 herramientas en <code>/mcp</code>.',
-    btnOpenApp: 'Abrir Web App ↗',
-    p2Domain: 'RegTech · MCP Pago x402 + Apify Actor',
-    p2Title: 'Argentina BCRA Credit Risk & Cheques Rechazados',
+      '<strong>Arquitectura multicanal:</strong> PWA en React, 54 rutas SSR de SEO/GEO + <code>/llms.txt</code> y servidor MCP público Streamable HTTP (5 tools).',
+    btnOpenApp: 'Abrir App ↗',
+    p4Domain: 'Fintech Conversacional · Bot Telegram',
+    p4Title: 'Bot Gastos — Anotador Inteligente',
+    p4Summary:
+      'Asistente financiero multimodal para Telegram que registra gastos desde texto, audios o fotos de tickets con confirmaciones seguras, topes por categoría y consultas en lenguaje natural.',
+    p4Bullet1:
+      '<strong>Pipeline multimodal y multi-orden:</strong> transcribe audios (Groq Whisper), lee tickets (Visión) y separa hasta 5 instrucciones por mensaje validadas con Zod.',
+    p4Bullet2:
+      '<strong>Guardrails financieros:</strong> lecturas dudosas y tickets requieren confirmación con botones inline; ninguna acción destructiva se ejecuta a ciegas por voz.',
+    p4Bullet3:
+      '<strong>Backend sólido:</strong> TypeScript estricto, PostgreSQL tipado (<code>pg</code>), resúmenes semanales idempotentes por zona horaria, CSV compatible con Excel es-AR y tests <code>node:test</code> sin DB.',
+    btnViewCode: 'Ver Código ↗',
+    p2Domain: 'RegTech · MCP Pago x402 + Apify',
+    p2Title: 'Riesgo Crediticio BCRA y Cheques',
     p2Summary:
-      'API y servidor MCP de evaluación crediticia KYB/KYC conectado directo a la API oficial del BCRA (Central de Deudores v1.0). Valida CUIT/CUIL, analiza historial de 24 meses y cheques rechazados y devuelve un score de riesgo 0–100.',
+      'API y servidor MCP de evaluación KYB/KYC conectado directo a la Central de Deudores oficial del BCRA (v1.0) con validación de CUIT, historial de 24 meses y score de riesgo 0–100.',
     p2Bullet1:
-      '<strong>Paywall agéntico HTTP 402 (<code>x402</code>):</strong> cobra US$0.02 en USDC sobre Base (<code>eip155:8453</code>) por reporte pago, con especificación OpenAPI 3.1 y metadatos Bazaar.',
+      '<strong>Paywall HTTP 402 (<code>x402</code>):</strong> cobra US$0.02 en USDC sobre Base por reporte, con OpenAPI 3.1 y metadatos de descubrimiento Bazaar.',
     p2Bullet2:
-      '<strong>Datos oficiales sin API key + scoring determinístico:</strong> validador de CUIT módulo 11, situación BCRA 1–5, cálculo de cheques impagos y caché en Cloudflare Edge de 1 hora.',
+      '<strong>Scoring determinístico:</strong> validación de CUIT módulo 11, análisis de Situación 1–5, cheques impagos y caché Edge de 1 hora.',
     p2Bullet3:
-      '<strong>Distribución multicanal:</strong> productivo en Cloudflare Workers (listado en <code>x402scan</code> y Glama), publicado en Apify Store (Pay-Per-Event) y acompañado por un template listo de n8n.',
-    p3Domain: 'B2B Compliance · MCP Pago x402 + Apify Actor',
-    p3Title: 'US Federal EHS Violations & B2B Compliance Leads',
+      '<strong>Distribución multicanal:</strong> productivo en Cloudflare Workers, publicado en Apify Store (Pay-Per-Event) + template listo para n8n.',
+    p3Domain: 'Datos B2B · MCP Pago x402 + Apify',
+    p3Title: 'US Federal EHS Compliance Leads',
     p3Summary:
-      'Servidor MCP y Apify Actor de inteligencia comercial que consulta registros federales oficiales de EE.UU. (EPA ECHO + modo opcional DOL OSHA v4) para rankear prospectos B2B de compliance según urgencia para aseguradoras y consultoras.',
+      'Servidor MCP y Apify Actor que consulta registros federales oficiales de EE.UU. (EPA ECHO + OSHA) para rankear empresas B2B con multas recientes según urgencia comercial.',
     p3Bullet1:
-      '<strong>Scoring comercial de urgencia (0–100):</strong> normaliza multas federales, infracciones prioritarias y códigos industriales NAICS en leads B2B listos para CRM.',
+      '<strong>Scoring de urgencia (0–100):</strong> normaliza multas federales, infracciones prioritarias y códigos NAICS en leads B2B listos para CRM.',
     p3Bullet2:
-      '<strong>Doble riel de monetización:</strong> micropagos HTTP <code>402</code> en USDC sobre Base (US$0.03/consulta) para agentes autónomos + facturación Pay-Per-Event en Apify Store.',
+      '<strong>Doble monetización:</strong> micropagos HTTP <code>402</code> en USDC sobre Base (US$0.03/consulta) para agentes autónomos + facturación Pay-Per-Event en Apify.',
     p3Bullet3:
-      '<strong>Automatización punta a punta:</strong> expone OpenAPI 3.1, <code>/.well-known/x402</code>, MCP Streamable HTTP (2 tools) y workflow programado en n8n.',
-    stackEyebrow: 'ARQUITECTURA Y ENFOQUE',
-    stackTitle: 'Cómo están construidos estos sistemas',
-    pillar1Title: 'Protocolos Agénticos y Pagos',
+      '<strong>Listo para automatizar:</strong> OpenAPI 3.1, <code>/.well-known/x402</code>, MCP Streamable HTTP (2 tools) y monitor programado en n8n.',
+    approachEyebrow: 'ENFOQUE DE INGENIERÍA',
+    approachTitle: 'Cómo trabajo',
+    pillar1Title: 'Lógica determinística donde importan los números',
     pillar1Body:
-      'Servidores MCP Streamable HTTP (JSON-RPC 2.0) pensados para Claude, Cursor y agentes autónomos, combinados con paywalls <code>x402</code> HTTP 402, esquemas Bazaar y OpenAPI 3.1 para cobro máquina a máquina sin API keys.',
-    pillar2Title: 'Infraestructura Edge-First',
+      'La IA resuelve lenguaje, voz y visión; el código determinístico resuelve plata, CUITs, esquemas Zod, exclusiones legales y confirmaciones con el usuario.',
+    pillar2Title: 'Confiabilidad en Edge y Backend',
     pillar2Body:
-      'Cloudflare Workers stateless con claves versionadas de Edge Cache API, rate limit por IP, logs estructurados en JSON y páginas SSR de SEO/GEO con respuestas en menos de 50 ms.',
-    pillar3Title: 'Motores Determinísticos de Dominio',
+      'Cloudflare Workers, PostgreSQL, caché Edge versionado, jobs programados idempotentes, rate limiting y tests unitarios limpios sin sobre-ingeniería.',
+    pillar3Title: 'Entrega punta a punta',
     pillar3Body:
-      'Cero adivinación de LLM donde importan los números y las reglas: verificación módulo 11 de CUIT, parsers en vivo de promos de góndola, clasificadores de exclusiones legales y scoring transparente.',
-    contactEyebrow: 'CONTACTO',
-    contactTitle: 'Construyamos algo útil.',
+      'Desde el modelo de datos e integraciones externas hasta UX móvil limpia, SSR indexable, deploy con Docker y endpoints MCP / OpenAPI listos para agentes.',
+    contactTitle: 'Hablemos.',
     contactDesc:
-      'Interesado en infraestructura de agentes IA, integraciones MCP, productos fintech y pipelines B2B automatizados. Escribime por GitHub o probá en vivo cualquiera de los endpoints de arriba.',
+      'Abierto a roles de AI Operations, automatización, producto fintech o backend — y con gusto te muestro cualquiera de estos sistemas en vivo.',
   },
 };
 
@@ -222,7 +244,11 @@ document.addEventListener('DOMContentLoaded', () => {
   } else {
     try {
       const saved = localStorage.getItem('romeagus_portfolio_lang');
-      if (saved === 'es' || saved === 'en') initialLang = saved;
+      if (saved === 'es' || saved === 'en') {
+        initialLang = saved;
+      } else if (navigator.language && navigator.language.toLowerCase().startsWith('es')) {
+        initialLang = 'es';
+      }
     } catch {}
   }
   applyLanguage(initialLang);
