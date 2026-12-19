@@ -36,6 +36,7 @@ const TRANSLATIONS = {
       '<strong>Safe human-in-the-loop:</strong> low-confidence parses and receipts require inline button confirmation; destructive commands never run blindly from voice.',
     p4Bullet3:
       '<strong>Production backend:</strong> strict TypeScript, typed PostgreSQL (<code>pg</code>), idempotent ISO-week cron summaries, es-AR Excel-safe CSV export, and DB-free <code>node:test</code> suite.',
+    btnTryTelegram: 'Try on Telegram ↗',
     btnViewCode: 'GitHub Repo ↗',
     p2Domain: 'RegTech · x402 Paid MCP + Apify',
     p2Title: 'BCRA Credit Risk & Bounced Checks',
@@ -109,6 +110,7 @@ const TRANSLATIONS = {
       '<strong>Guardrails financieros:</strong> lecturas dudosas y tickets requieren confirmación con botones inline; ninguna acción destructiva se ejecuta a ciegas por voz.',
     p4Bullet3:
       '<strong>Backend sólido:</strong> TypeScript estricto, PostgreSQL tipado (<code>pg</code>), resúmenes semanales idempotentes por zona horaria, CSV compatible con Excel es-AR y tests <code>node:test</code> sin DB.',
+    btnTryTelegram: 'Probar en Telegram ↗',
     btnViewCode: 'Ver Código ↗',
     p2Domain: 'RegTech · MCP Pago x402 + Apify',
     p2Title: 'Riesgo Crediticio BCRA y Cheques',
